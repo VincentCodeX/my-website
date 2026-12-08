@@ -76,6 +76,7 @@ description: 部落格文章自動化配圖、800x422 WebP 轉檔、SEO alt 標�
 2. **第二步（更新桌面備份）**：更新 `/Users/vincent/Desktop/<filename>.md`。
 3. **第三步（最後才寫入正式文章觸發自動發布）**：確認圖片都已在 `public/images/` 後，才將最終 `.md` 寫入 `/Users/vincent/Desktop/my-website/src/content/blog/<filename>.md`，讓自動發布腳本把圖片與文章一起打包推送。
 4. **第四步（驗證 Git 狀態與更新日誌）**：檢查 `.git` 紀錄或 `git status`，確認圖片沒有遺留在未追蹤（`??`）狀態，並在 `/Users/vincent/.gemini/antigravity/brain/<conversation-id>/walkthrough.md` 尾端追加本次成果紀錄。
+5. **改圖／修改已發布文章的例外規則**：背景自動發布腳本僅監聽「新增文章」。若本次作業是**替換已發布文章的圖片或修改既有 `.md` 內容**，完成檔案覆蓋後必須主動執行 `git add`、`git commit` 與 `git push`，確保線上網站同步更新。
 
 ---
 
