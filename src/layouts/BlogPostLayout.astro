@@ -18,9 +18,49 @@ const formatYmd = (date: Date) =>
 
 const formattedPubDate = formatYmd(pubDate);
 const formattedUpdatedDate = updatedDate ? formatYmd(updatedDate) : undefined;
+
+const siteOrigin = Astro.site ? Astro.site.origin : 'https://vincent2077.com';
+const articleUrl = new URL(Astro.url.pathname, siteOrigin).toString();
+const imageSource = heroImage ?? '/og-image.jpg';
+const resolvedImage = imageSource.startsWith('http')
+  ? imageSource
+  : new URL(imageSource, siteOrigin).toString();
+
+const blogPostingSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  description: description,
+  image: [resolvedImage],
+  datePublished: pubDate.toISOString(),
+  dateModified: (updatedDate ?? pubDate).toISOString(),
+  inLanguage: 'zh-TW',
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': articleUrl,
+  },
+  author: {
+    '@type': 'Person',
+    name: 'Vincent (文森遊戲)',
+    url: `${siteOrigin}/about/`,
+    sameAs: ['https://www.youtube.com/@VincentGame'],
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: '文森遊戲',
+    url: siteOrigin,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${siteOrigin}/favicon-32x32.png`,
+    },
+  },
+  ...(tags && tags.length > 0 ? { keywords: tags.join(', ') } : {}),
+};
+const safeJsonLd = JSON.stringify(blogPostingSchema).replace(/</g, '\\u003c');
 ---
 
 <BaseLayout title={`${title} - 文森遊戲`} description={description} ogImage={heroImage} ogType="article">
+  <script slot="head" is:inline type="application/ld+json" set:html={safeJsonLd} />
 
   <Navigation />
 
