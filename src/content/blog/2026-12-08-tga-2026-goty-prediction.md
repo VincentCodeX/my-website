@@ -17,6 +17,19 @@ heroImage: "/images/tga-2026-goty-prediction.webp"
 
 三週過去了，GTA 6 已經正式發售，評分也出爐了。距離頒獎典禮只剩幾天，現在正好來對一下自己的預測。
 
+<div style="text-align:center;">
+  <img
+    src="/images/tga-2026-goty-prediction.webp"
+    alt="TGA 2026 年度遊戲預測：金色獎盃左側為 GTA 6 邁阿密霓虹跑車、右側為惡靈古堡安魂曲血紅恐怖廢墟與保護傘標誌的對決視覺"
+    style="
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+      border-radius: 12px;
+    "
+  />
+</div>
+
 > 📌 **頒獎時間：**
 > 美國時間 12/10 於洛杉磯 Peacock Theater 舉行，台灣時間是 **12/11（週五）早上約 8:30**。
 
@@ -29,6 +42,19 @@ heroImage: "/images/tga-2026-goty-prediction.webp"
 
 ## 🏆 2. GOTY 六強逐一分析
 
+<div style="text-align:center;">
+  <img
+    src="/images/tga-2026-goty-six-contenders.webp"
+    alt="TGA 2026 年度遊戲 GOTY 六強象徵展台：GTA 6 霓虹棕櫚樹、惡靈古堡安魂曲古董鑰匙、時之笛三角力量與陶笛、Control Resonant、影之刃零與 007 First Light"
+    style="
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+      border-radius: 12px;
+    "
+  />
+</div>
+
 ### 🚗 Grand Theft Auto VI（Rockstar Games）
 
 * **優勢**：Metacritic 媒體分 **99 分**，追平《時之笛》保持多年的史上最高紀錄。開放世界的規模與細節，幾乎沒有對手。
@@ -36,7 +62,7 @@ heroImage: "/images/tga-2026-goty-prediction.webp"
 
 ### 🧟 惡靈古堡：安魂曲（Capcom）
 
-* **優勢**：剛在**金搖桿獎（Golden Joystick Awards）拿下「Ultimate Game of the Year」**，同時抱回主機年度遊戲、最佳主角表演（Grace 的配音演員 Angela Sant'Albano）等大獎。Metacritic 玩家分一度高達 9.5。
+* **優勢**：11 月在**金搖桿獎（Golden Joystick Awards）拿下最大獎「Ultimate Game of the Year」**（以 17% 的玩家票險勝《影之刃零》），同時抱回主機年度遊戲、最佳主角表演（Grace 的配音演員 Angela Sant'Albano）等大獎。Metacritic 玩家分一度高達 9.5。
 * **劣勢**：媒體分約 88～89 分，和 GTA 6 的 99 分比起來差了一截，而 TGA 的評審票占了 90%。
 
 ### 🗡️ 薩爾達傳說：時之笛 重製版（Nintendo）
@@ -66,7 +92,7 @@ heroImage: "/images/tga-2026-goty-prediction.webp"
 老實說，如果只看數據，今年的懸念不大：
 
 * **媒體分 99**：TGA 的最終結果是**評審團 90%＋玩家投票 10%**，評審就是這些給分的媒體
-* **預測市場一面倒**：Kalshi、Polymarket 等平台給 GTA 6 的勝率大約 **95%**
+* **預測市場一面倒**：Kalshi、Polymarket 等平台給 GTA 6 的勝率大約 **95%**，時之笛約 5%，安魂曲只有 1～2%
 * **Rockstar 的份量**：這是十幾年來全球最受矚目的一款遊戲
 
 所以就算玩家分被洗版，對 TGA 結果的影響其實很有限。**理智上，我預測 GTA 6 拿下年度遊戲。**
@@ -74,6 +100,19 @@ heroImage: "/images/tga-2026-goty-prediction.webp"
 <hr />
 
 ## ❤️ 4. 但我心裡希望：《惡靈古堡：安魂曲》
+
+<div style="text-align:center;">
+  <img
+    src="/images/tga-2026-reason-vs-heart.webp"
+    alt="理智與感性的天秤：左側數據圖表與金幣代表 GTA 6 評分優勢，右側紅色水晶心與洋館鑰匙代表惡靈古堡安魂曲的情感投入，天秤偏向感性"
+    style="
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+      border-radius: 12px;
+    "
+  />
+</div>
 
 這三款我都玩過：GTA 6、安魂曲、時之笛重製版。玩完之後，我心中的年度遊戲是**安魂曲**。
 
@@ -95,6 +134,19 @@ GTA 6 的技術和開放世界真的沒話說，但我不太喜歡它的劇情�
 
 ## 🗡️ 5. 時之笛重製版：經典不需要加料
 
+<div style="text-align:center;">
+  <img
+    src="/images/tga-2026-ocarina-remake-classic.webp"
+    alt="薩爾達傳說時之笛重製版：神殿石台上的藍色時之陶笛與三角力量，從 1998 年低多邊形畫面過渡到現代高畫質，象徵忠於原作的全面翻新"
+    style="
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+      border-radius: 12px;
+    "
+  />
+</div>
+
 雖然我不認為時之笛會拿 GOTY，但它是今年讓我最感動的作品之一。
 
 與其說它「改變」了什麼，不如說它**什麼都沒亂加**：
@@ -111,11 +163,11 @@ GTA 6 的技術和開放世界真的沒話說，但我不太喜歡它的劇情�
 
 ## 📋 6. 其他獎項我怎麼押？
 
-| 獎項 | 我的預測 | 一句話理由 |
+| 獎項 | 我希望得獎 | 一句話理由 |
 | --- | --- | --- |
-| 年度遊戲 | GTA VI | 媒體 99 分＋評審占 90% |
+| 🏆 **年度遊戲** | **惡靈古堡：安魂曲** | 最能讓我投入、帶出情緒的一款（理智預測則是 GTA VI） |
 | 最佳遊戲指導 | GTA VI | 規模與完成度難以超越 |
-| 最佳敘事 | 惡靈古堡：安魂曲 | 純虛構、情緒張力強（這題有點私心） |
+| 最佳敘事 | 惡靈古堡：安魂曲 | 純虛構、情緒張力強 |
 | 最佳表演 | Angela Sant'Albano（安魂曲） | 金搖桿已經拿下同類獎項 |
 | 最佳美術指導 | 時之笛 重製版 | 經典全面翻新 |
 | 最佳配樂與音樂 | 時之笛 重製版 | 經典旋律＋重新編曲 |
@@ -140,7 +192,7 @@ GTA 6 在技術上幾乎無可挑剔，拿 GOTY 我完全能接受。但遊戲�
 * 🧠 **預測會贏**：GTA VI
 * ❤️ **希望會贏**：惡靈古堡：安魂曲
 
-如果安魂曲真的爆冷，我應該會在電腦前大叫吧 😂
+預測市場只給安魂曲 1～2% 的機會，但金搖桿獎已經證明玩家站在它這邊。如果它真的在 TGA 爆冷，我應該會在電腦前大叫吧 😂
 
 ### 💬 想問大家
 
@@ -154,10 +206,13 @@ GTA 6 在技術上幾乎無可挑剔，拿 GOTY 我完全能接受。但遊戲�
 > 📌 **資料說明：**
 > 本文評分與得獎資料整理自 12/8 前的公開報導，Metacritic 分數會隨時間變動。部分遊戲中文譯名可能與官方不同，詳細內容請以 TGA 官網為準。
 >
-> 🔗 **參考資料：**
-> - [The Game Awards 官方網站](https://thegameawards.com/)
-> - [Metacritic：Grand Theft Auto VI](https://www.metacritic.com/game/grand-theft-auto-vi/)
-> - [Golden Joystick Awards 2026 得獎名單（GamesRadar+）](https://www.gamesradar.com/)
+> 🔗 **相關文章：**
+> - [TGA 2026 入圍名單全整理：GTA 6 還沒發售就拿 8 項提名](/blog/2026-11-18-tga-2026-nominees)
+> - [GTA 6 媒體 99 分、玩家只給 5.6：史上最大評分落差](/blog/GTA6-媒體與玩家評分落差)
+> - [2027 年 4 月 8 日：《FINAL FANTASY VII 啟示》公布發售日](/blog/ff7-revelation-2027-4-8)
+> - [《薩爾達傳說 時之笛》重製版 96 分、4 天賣 520 萬：全收集 40 小時後的心得](/blog/zelda-ocarina-of-time-remake)
+>
+> 📰 **報導來源：** The Game Awards 官網、Metacritic、Forbes、Golden Joystick Awards 2026 得獎報導、Kalshi／Polymarket 預測市場數據。
 
 <hr />
 
