@@ -20,8 +20,8 @@ const relativePath = currentPath.replace(base.slice(0, -1), '') || '/';
       <a href={`${base}blog/`} class:list={['nav-link', { active: relativePath.toLowerCase().startsWith('/blog') }]}>
         部落格
       </a>
-      <a href={`${base}projects/`} class:list={['nav-link', { active: relativePath.toLowerCase().startsWith('/projects') }]}>
-        專案
+      <a href={`${base}games/`} class:list={['nav-link', { active: relativePath.toLowerCase().startsWith('/games') }]}>
+        最近在玩
       </a>
       <a href={`${base}about/`} class:list={['nav-link', { active: relativePath.toLowerCase().startsWith('/about') }]}>
         關於我
@@ -47,7 +47,7 @@ const relativePath = currentPath.replace(base.slice(0, -1), '') || '/';
   <div class="mobile-menu-content">
     <a href={base} class:list={['mobile-nav-link', { active: relativePath === '/' }]}>首頁</a>
     <a href={`${base}blog/`} class:list={['mobile-nav-link', { active: relativePath.startsWith('/blog') }]}>部落格</a>
-    <a href={`${base}projects/`} class:list={['mobile-nav-link', { active: relativePath.startsWith('/projects') }]}>專案</a>
+    <a href={`${base}games/`} class:list={['mobile-nav-link', { active: relativePath.startsWith('/games') }]}>最近在玩</a>
     <a href={`${base}about/`} class:list={['mobile-nav-link', { active: relativePath.startsWith('/about') }]}>關於我</a>
     <a href="/youtube/" class:list={['mobile-nav-link', { active: relativePath.startsWith('/youtube') }]}>頻道介紹</a>
   </div>

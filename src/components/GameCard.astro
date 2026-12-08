@@ -1,0 +1,394 @@
+---
+interface Props {
+  id: string;
+  title: string;
+  status: 'playing' | 'completed';
+  platform: string;
+  rating?: number | undefined;
+  review: string;
+  cover?: string | undefined;
+  tags?: string[] | undefined;
+  blogUrl?: string | undefined;
+  videoUrl?: string | undefined;
+}
+
+const base = import.meta.env.BASE_URL;
+const { id, title, status, platform, rating, review, cover, tags, blogUrl, videoUrl } = Astro.props;
+
+const coverSrc = cover?.startsWith('/') ? `${base}${cover.slice(1)}` : cover;
+const resolvedBlogUrl = blogUrl?.startsWith('/') ? `${base}${blogUrl.slice(1)}` : blogUrl;
+
+// 狀態顯示設定
+const statusConfig = {
+  playing: { label: '正在玩', className: 'status-playing' },
+  completed: { label: '已破關', className: 'status-completed' },
+} as const;
+
+const currentStatus = statusConfig[status];
+
+// 計算 5 顆星的每一顆狀態（full / half / empty）
+const clampedRating = typeof rating === 'number' ? Math.max(0, Math.min(5, rating)) : undefined;
+const stars = clampedRating !== undefined
+  ? Array.from({ length: 5 }, (_, idx) => {
+      const starIndex = idx + 1;
+      if (clampedRating >= starIndex) return 'full';
+      if (clampedRating >= starIndex - 0.5) return 'half';
+      return 'empty';
+    })
+  : [];
+
+// 為半星 SVG 漸層產生唯一 ID，避免多張卡片衝突
+const safeId = id.replace(/[^a-zA-Z0-9_-]/g, '');
+---
+
+<article class="game-card" data-status={status}>
+  <div class="game-cover-wrap">
+    {coverSrc ? (
+      <img src={coverSrc} alt={title} class="game-cover" loading="lazy" />
+    ) : (
+      <div class="game-cover-placeholder" aria-hidden="true">
+        <span>{title}</span>
+      </div>
+    )}
+    <div class="cover-badges">
+      <span class:list={['status-badge', currentStatus.className]}>
+        {status === 'playing' && <span class="pulse-dot" aria-hidden="true"></span>}
+        {currentStatus.label}
+      </span>
+      <span class="platform-badge">{platform}</span>
+    </div>
+  </div>
+
+  <div class="game-body">
+    <h2 class="game-title">{title}</h2>
+
+    <div class="rating-row">
+      {clampedRating !== undefined ? (
+        <div class="star-rating" aria-label={`推薦指數 ${clampedRating} 顆星（滿分 5 顆星）`}>
+          <div class="stars" aria-hidden="true">
+            {stars.map((state, index) => (
+              <svg
+                class:list={['star-icon', `star-${state}`]}
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+              >
+                {state === 'half' && (
+                  <defs>
+                    <linearGradient id={`half-star-${safeId}-${index}`} x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="50%" stop-color="#FBBF24" />
+                      <stop offset="50%" stop-color="rgba(148, 163, 184, 0.25)" />
+                    </linearGradient>
+                  </defs>
+                )}
+                <path
+                  d="M12 2.5l2.93 5.94 6.56.95-4.75 4.63 1.12 6.53L12 17.46l-5.86 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"
+                  fill={
+                    state === 'full'
+                      ? '#FBBF24'
+                      : state === 'half'
+                      ? `url(#half-star-${safeId}-${index})`
+                      : 'rgba(148, 163, 184, 0.22)'
+                  }
+                  stroke={state === 'empty' ? 'rgba(148, 163, 184, 0.35)' : '#F59E0B'}
+                  stroke-width="1.2"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            ))}
+          </div>
+          <span class="rating-score">{clampedRating.toFixed(1)}</span>
+          <span class="rating-max">/ 5.0</span>
+        </div>
+      ) : (
+        <span class="rating-pending">尚未評分</span>
+      )}
+    </div>
+
+    <p class="game-review">{review}</p>
+
+    {tags && tags.length > 0 && (
+      <div class="game-tags">
+        {tags.map((tag) => (
+          <span class="tag">#{tag}</span>
+        ))}
+      </div>
+    )}
+
+    {(resolvedBlogUrl || videoUrl) && (
+      <div class="game-links">
+        {resolvedBlogUrl && (
+          <a href={resolvedBlogUrl} class="game-link">
+            <span>看相關文章</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        )}
+        {videoUrl && (
+          <a href={videoUrl} class="game-link" target="_blank" rel="noopener noreferrer">
+            <span>看頻道影片</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+          </a>
+        )}
+      </div>
+    )}
+  </div>
+</article>
+
+<style>
+  .game-card {
+    display: flex;
+    flex-direction: column;
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1.125rem;
+    overflow: hidden;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.28s ease,
+      box-shadow 0.28s ease,
+      background-color 0.28s ease;
+  }
+
+  .game-card:hover {
+    transform: translateY(-4px);
+    background: rgba(15, 23, 42, 0.8);
+    border-color: rgba(249, 115, 22, 0.48);
+    box-shadow: 0 16px 36px rgba(2, 6, 23, 0.48),
+      0 0 24px rgba(234, 88, 12, 0.14);
+  }
+
+  .game-cover-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: rgba(2, 6, 23, 0.7);
+  }
+
+  .game-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+  }
+
+  .game-card:hover .game-cover {
+    transform: scale(1.04);
+  }
+
+  .game-cover-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    text-align: center;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: rgba(241, 245, 249, 0.85);
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.95));
+  }
+
+  .cover-badges {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    right: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    pointer-events: none;
+  }
+
+  .status-badge,
+  .platform-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.28rem 0.7rem;
+    border-radius: 9999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .status-playing {
+    background: rgba(6, 78, 59, 0.78);
+    border: 1px solid rgba(52, 211, 153, 0.55);
+    color: #A7F3D0;
+  }
+
+  .status-completed {
+    background: rgba(120, 53, 15, 0.78);
+    border: 1px solid rgba(251, 191, 36, 0.55);
+    color: #FDE68A;
+  }
+
+  .pulse-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 9999px;
+    background: #34D399;
+    box-shadow: 0 0 8px #34D399;
+    animation: pulse 1.8s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.45;
+      transform: scale(0.85);
+    }
+  }
+
+  .platform-badge {
+    background: rgba(2, 6, 23, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #E2E8F0;
+  }
+
+  .game-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.35rem 1.45rem 1.45rem;
+  }
+
+  .game-title {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--color-text);
+    line-height: 1.35;
+    margin-bottom: 0.65rem;
+    transition: color 0.2s ease;
+  }
+
+  .game-card:hover .game-title {
+    color: #FB923C;
+  }
+
+  .rating-row {
+    margin-bottom: 0.9rem;
+  }
+
+  .star-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .stars {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.18rem;
+  }
+
+  .star-icon {
+    filter: drop-shadow(0 0 6px rgba(251, 191, 36, 0.25));
+  }
+
+  .rating-score {
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #FDE68A;
+    margin-left: 0.15rem;
+  }
+
+  .rating-max {
+    font-size: 0.78rem;
+    color: var(--color-text-dim);
+  }
+
+  .rating-pending {
+    display: inline-block;
+    font-size: 0.82rem;
+    color: #C4B5FD;
+    letter-spacing: 0.02em;
+  }
+
+  .game-review {
+    color: #CBD5E1;
+    font-size: 0.92rem;
+    line-height: 1.7;
+    margin-bottom: 1.15rem;
+    flex: 1;
+  }
+
+  .game-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 1.1rem;
+  }
+
+  .tag {
+    padding: 0.22rem 0.62rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 9999px;
+    font-size: 0.74rem;
+    color: var(--color-text-dim);
+  }
+
+  .game-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    padding-top: 0.95rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
+  .game-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.42rem 0.9rem;
+    color: #F8FAFC;
+    background: rgba(15, 23, 42, 0.62);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 9999px;
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 600;
+    transition: transform 0.22s ease,
+      background-color 0.22s ease,
+      border-color 0.22s ease,
+      color 0.22s ease;
+  }
+
+  .game-link svg {
+    color: #FB923C;
+    transition: transform 0.22s ease, color 0.22s ease;
+  }
+
+  .game-link:hover,
+  .game-link:focus-visible {
+    transform: translateY(-2px);
+    color: #FFF7ED;
+    background: rgba(234, 88, 12, 0.18);
+    border-color: rgba(249, 115, 22, 0.6);
+    outline: none;
+  }
+
+  .game-link:hover svg,
+  .game-link:focus-visible svg {
+    color: #FFF7ED;
+    transform: translateX(2px);
+  }
+</style>

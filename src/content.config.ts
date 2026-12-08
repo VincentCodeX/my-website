@@ -13,19 +13,20 @@ const blog = defineCollection({
   }),
 });
 
-const projects = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
+const games = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/games' }),
   schema: z.object({
     title: z.string(),
-    description: z.string(),
-    image: z.string().optional(),
-    link: z.string().optional(),
-    github: z.string().optional(),
+    status: z.enum(['playing', 'completed']),
+    platform: z.string(),
+    rating: z.number().min(0).max(5).optional(),
+    review: z.string(),
+    cover: z.string().optional(),
+    playDate: z.coerce.date(),
     tags: z.array(z.string()).optional(),
-    featured: z.boolean().default(false),
-    website: z.string().optional(),
-
+    blogUrl: z.string().optional(),
+    videoUrl: z.string().optional(),
   }),
 });
 
-export const collections = { blog, projects };
+export const collections = { blog, games };
