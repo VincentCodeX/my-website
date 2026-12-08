@@ -1,0 +1,221 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navigation from '../components/Navigation.astro';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="404 找不到頁面 | 文森遊戲"
+  description="您所尋找的頁面不存在或已移動，歡迎返回首頁或前往部落格瀏覽最新文章。"
+>
+  <Navigation />
+
+  <main class="not-found-page">
+    <div class="container">
+      <section class="not-found-card">
+        <span class="error-badge">ERROR 404</span>
+        <h1 class="error-code">404</h1>
+        <h2 class="error-title">這張地圖尚未解鎖，或頁面已經搬家了</h2>
+        <p class="error-desc">
+          你點開的網址可能輸入錯誤、連結已失效，或是內容已移至其他位置。<br />
+          不如先回到首頁存檔點，或去部落格看看最新的遊戲與 AI 實測文章吧！
+        </p>
+
+        <div class="action-group">
+          <a href={base} class="btn btn-primary-pill">
+            <span>返回首頁</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </a>
+
+          <a href={`${base}blog/`} class="btn btn-secondary-pill">
+            <span>瀏覽最新文章</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  .not-found-page {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: calc(var(--nav-height) + 2rem) 1.5rem 4rem;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .not-found-card {
+    text-align: center;
+    background: rgba(15, 23, 42, 0.68);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 1.25rem;
+    padding: 3.5rem 2.25rem;
+    box-shadow: 0 20px 50px rgba(2, 6, 23, 0.45);
+    animation: fadeInUp 0.6s ease-out;
+  }
+
+  .error-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    color: #FB923C;
+    margin-bottom: 1rem;
+    padding: 0.32rem 0.9rem;
+    background: rgba(234, 88, 12, 0.12);
+    border: 1px solid rgba(249, 115, 22, 0.3);
+    border-radius: 9999px;
+  }
+
+  .error-code {
+    font-family: var(--font-heading);
+    font-size: clamp(4.5rem, 15vw, 7.5rem);
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #FFF7ED 0%, #FB923C 55%, #EA580C 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .error-title {
+    font-family: var(--font-heading);
+    font-size: clamp(1.35rem, 3.5vw, 1.8rem);
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 1rem;
+    line-height: 1.4;
+  }
+
+  .error-desc {
+    color: var(--color-text-dim);
+    font-size: 0.98rem;
+    line-height: 1.8;
+    max-width: 520px;
+    margin: 0 auto 2.25rem;
+  }
+
+  .action-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 50px;
+    padding: 0.75rem 1.65rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-family: var(--font-body);
+    border-radius: 9999px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      box-shadow 0.25s ease,
+      color 0.25s ease;
+  }
+
+  .btn-primary-pill {
+    background: rgba(234, 88, 12, 0.22);
+    border: 1px solid rgba(249, 115, 22, 0.55);
+    color: #FFF7ED;
+  }
+
+  .btn-primary-pill svg {
+    color: #FDBA74;
+    transition: transform 0.25s ease, color 0.25s ease;
+  }
+
+  .btn-primary-pill:hover,
+  .btn-primary-pill:focus-visible {
+    transform: translateY(-3px);
+    background: rgba(234, 88, 12, 0.34);
+    border-color: rgba(251, 146, 60, 0.85);
+    box-shadow: 0 12px 28px rgba(2, 6, 23, 0.45),
+      0 0 22px rgba(234, 88, 12, 0.3);
+    outline: none;
+  }
+
+  .btn-secondary-pill {
+    background: rgba(15, 23, 42, 0.62);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #F8FAFC;
+  }
+
+  .btn-secondary-pill svg {
+    color: #FB923C;
+    transition: transform 0.25s ease, color 0.25s ease;
+  }
+
+  .btn-secondary-pill:hover,
+  .btn-secondary-pill:focus-visible {
+    transform: translateY(-3px);
+    background: rgba(234, 88, 12, 0.18);
+    border-color: rgba(249, 115, 22, 0.6);
+    color: #FFF7ED;
+    box-shadow: 0 12px 28px rgba(2, 6, 23, 0.4),
+      0 0 22px rgba(234, 88, 12, 0.24);
+    outline: none;
+  }
+
+  .btn-secondary-pill:hover svg,
+  .btn-secondary-pill:focus-visible svg {
+    color: #FFF7ED;
+    transform: translateX(4px);
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .not-found-card {
+      padding: 2.5rem 1.5rem;
+    }
+
+    .action-group {
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .btn {
+      width: 100%;
+      max-width: 280px;
+    }
+  }
+</style>
