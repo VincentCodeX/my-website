@@ -28,11 +28,40 @@ heroImage: "/images/tifa-popularity-hero.webp"
   />
 </div>
 
-一邊是 Capcom 宣布蒂法將作為《快打旋風 6》第四賽季客串角色，在 2027 年 1 月正式踢進街頭擂台；另一邊則是 HoYoverse 的《崩壞：星穹鐵道》也官宣和《FF7 重製版》展開大型聯動，預定 2027 年第三季讓蒂法登上星穹列車。
+一邊是 Capcom 宣布蒂法將作為《快打旋風 6》第四賽季客串角色，在 **2027 年 1 月 26 日**正式踢進街頭擂台（甚至連圍牆商店街的紫色禮服都做成 Outfit 2 了！）；另一邊則是 HoYoverse 的《崩壞：星穹鐵道》官宣和《FF7 重製版》展開大型聯動，預定 **2027 年第三季**讓蒂法登上星穹列車。
 
-再加上先前的《要塞英雄》（Fortnite），以及 2027 年春季即將發售的三部曲終章《FF7 Revelation》，**2027 年簡直就是「蒂法年」。**
+再加上 **2027 年 4 月 8 日**即將發售的三部曲終章《Final Fantasy VII 啟示（Revelation）》，以及先前的《要塞英雄》（Fortnite）合作，**2027 年簡直就是「蒂法年」**。
 
-冷靜下來想一想，其實這件事很不可思議。遊戲界的女主角來來去去，有的紅極一時、有的隨系列退燒，為什麼一個 1997 年在 PS1 上還是幾塊多邊形的角色，過了將近 30 年，不但沒有被時代淘汰，反而成為各大遊戲廠商最愛搶的跨界寵兒？
+<div style="width:100%; max-width:100%; overflow-x:auto; margin: 20px 0; border-radius:12px;">
+  <table style="width:100%; max-width:100%; border-collapse:collapse; background:rgba(255,255,255,0.04); border-radius:12px; overflow:hidden; font-size:0.92rem; line-height:1.5; word-break:break-word;">
+    <thead>
+      <tr style="background:rgba(255,255,255,0.08); text-align:left;">
+        <th style="padding:10px 12px; width:24%;">預計時間</th>
+        <th style="padding:10px 12px; width:28%;">登場作品</th>
+        <th style="padding:10px 12px; width:48%;">合作亮點</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="border-top:1px solid rgba(255,255,255,0.08);">
+        <td style="padding:10px 12px;">2027/01/26</td>
+        <td style="padding:10px 12px;"><strong>《快打旋風 6》</strong></td>
+        <td style="padding:10px 12px;">第 4 賽季客串鬥士，重現贊干流格鬥技與紫色禮服造型</td>
+      </tr>
+      <tr style="border-top:1px solid rgba(255,255,255,0.08);">
+        <td style="padding:10px 12px;">2027/04/08</td>
+        <td style="padding:10px 12px;"><strong>《FF7 啟示》</strong></td>
+        <td style="padding:10px 12px;">重製三部曲完結篇，全平台同步發售</td>
+      </tr>
+      <tr style="border-top:1px solid rgba(255,255,255,0.08);">
+        <td style="padding:10px 12px;">2027 Q3</td>
+        <td style="padding:10px 12px;"><strong>《崩壞：星穹鐵道》</strong></td>
+        <td style="padding:10px 12px;">跨次元大型聯動，登上星穹列車與開拓者並肩作戰</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+冷靜下來想一想，其實這件事很不可思議。遊戲界的女主角來來去去，有的紅極一時、有的隨系列退燒——為什麼一個 1997 年在 PS1 上還是幾塊多邊形的角色，過了快 30 年不但沒過氣，反而成為各大遊戲廠商最愛搶的跨界寵兒？
 
 <hr />
 
@@ -72,7 +101,8 @@ heroImage: "/images/tifa-popularity-hero.webp"
 ### 💡 該出手時，她用拳頭解決問題
 溫柔不代表柔弱。當夥伴遇到危機，這個外表性感又溫柔的女生，隨時可以換上拳套衝在最前線近身肉搏。
 
-簡單說，**她的好身材讓玩家「第一秒就愛上」，而她的性格厚度與戰力，讓玩家「三十年都離不開」。**
+> 💬 **一句話總結：**
+> 她的好身材讓玩家「第一秒就愛上」，而她的性格厚度與戰力，讓玩家「三十年都離不開」。
 
 <hr />
 
@@ -114,9 +144,9 @@ heroImage: "/images/tifa-popularity-hero.webp"
 ### 🥊 (1) 「武術家」設定在遊戲界太百搭了
 在充滿劍士、槍手與魔法師的 JRPG 世界裡，赤手空拳戰鬥的女主角本來就相對稀缺。蒂法修習的「贊干流格鬥術」，讓她的動作模組天生就適合移植到各種遊戲類型：
 
-* 進到《快打旋風 6》這類硬派格鬥遊戲，她的拳腳連段與極限技完全就是量身打造，不用硬改設定。
-* 進到《崩壞：星穹鐵道》這類華麗演出的二次元 RPG，拳拳到肉的特效同樣極具視覺張力。
-* 進到射擊或大逃殺遊戲，幹練的街頭穿搭與俐落身手也毫不突兀。
+* **格鬥遊戲（如《快打旋風 6》）**：拳腳連段與極限技完全量身打造，不用硬改設定。
+* **二次元 RPG（如《崩壞：星穹鐵道》）**：高速近身連擊搭上華麗特效，視覺張力十足。
+* **射擊與大逃殺（如《要塞英雄》）**：幹練的街頭穿搭與俐落身手同樣毫不突兀。
 
 ### 🎨 (2) 極高的風格轉換容錯率
 有些角色換了畫風就「認不出來」，但蒂法的造型元素太鮮明——黑長直髮、紅眼眸、黑白紅撞色、傲人身材曲線與拳套。
@@ -134,10 +164,28 @@ heroImage: "/images/tifa-popularity-hero.webp"
 
 回頭看蒂法這個角色，你會發現她的成功並不是單靠某一個瞬間的爆紅，而是一個罕見的完美閉環：
 
-**一眼心動的頂級身材 ＋ 讓人共鳴的溫柔與堅強 ＋ 爽快好用的武術家定位 ＋ 橫跨三十年的持續翻新。**
+> **一眼心動的頂級身材 ＋ 讓人共鳴的溫柔與堅強 ＋ 爽快好用的武術家定位 ＋ 橫跨三十年的持續翻新。**
 
 性感外貌決定了男性玩家會不會在第一秒「被她徹底圈粉」，但性格重量與玩法魅力，才決定了這個角色能不能活過三個世代、甚至跨出自己的遊戲宇宙。
 
-2027 年很快就要到了，從年初的《快打旋風 6》、春季的《FF7 Revelation》終章，到第三季的《崩壞：星穹鐵道》，看來明年我們還會繼續在各種螢幕上看到蒂法揮拳的身影。
+### 💬 想問問大家
+1. 2027 年的《快打旋風 6》、《FF7 啟示》與《崩壞：星穹鐵道》，你最期待在哪一款裡操作蒂法？
+2. 你當初是因為哪一個造型、劇情或戰鬥手感被蒂法圈粉的？
+3. 除了蒂法之外，你心中還有哪一位電玩角色也擁有這種「紅 30 年不退燒」的體質？
 
-**你最期待在接下來的哪一款遊戲裡操作蒂法？還是對她哪一個造型或劇情印象最深？歡迎在下面留言聊聊！**
+> 🔗 **Final Fantasy VII & TGA 2026 站內延伸閱讀：**
+> - [2027年4月8日：《FINAL FANTASY VII 啟示》公布發售日，卻打破了前兩代的獨佔慣例](/blog/ff7-revelation-2027-4-8)
+> - [FF7 終章《Revelation》新情報全整理——飛空艇、換裝、古代兵器](/blog/ff7-revelation)
+> - [《GTA 6》橫掃 TGA 2026 拿年度遊戲：理性上我服，但吃盡壓線與時代紅利的它，還是贏不了我心中的《惡靈 9》](/blog/2026-12-13-tga-2026-gta6-vs-re9)
+
+<hr />
+
+## 📚 參考資料
+- 🔗 [Final Fantasy VII Rebirth 官方網站（Square Enix）](https://www.square-enix-games.com/en_US/games/final-fantasy-vii-rebirth)
+- 🔗 [Street Fighter 6 官方網站（Capcom）](https://www.streetfighter.com/6/)
+- 🔗 [《崩壞：星穹鐵道》官方網站（HoYoverse）](https://hsr.hoyoverse.com/)
+- 🔗 [Tifa Lockhart 角色完整資料與跨界登場紀錄（Final Fantasy Wiki）](https://finalfantasy.fandom.com/wiki/Tifa_Lockhart)
+
+<hr />
+
+*對了，也歡迎訂閱我的 YouTube 頻道 [Vincent Game Channel](https://www.youtube.com/@VincentGame) 👾*
