@@ -5,7 +5,7 @@ import Navigation from '../components/Navigation.astro';
 const base = import.meta.env.BASE_URL;
 ---
 
-<BaseLayout title="文森｜關於我" description="我是Vincent，一個做遊戲 YouTube 的人，也愛研究 AI 工具，歡迎來認識我">
+<BaseLayout title="文森｜關於我" description="我是 Vincent，一個從磁碟機時代玩到現在的老玩家，經營遊戲 YouTube 頻道，分享遊戲產業觀察與真實的遊玩心得。">
   <Navigation />
 
   <main class="about-page">
@@ -18,15 +18,17 @@ const base = import.meta.env.BASE_URL;
       <div class="content-grid">
         <section class="content-section intro-section">
           <h2>你好！我是 Vincent</h2>
-          <p>
-            一個持續在探索創作與發現工具的人。<br />
-            目前在遊戲 YouTube 頻道的內容與 AI 工具的研究上，慢慢找出適合自己的節奏。
-            我覺得真正的專業是「不斷嘗試和學習」，並且保持對新事物充滿好奇心。
-          </p>
-          <p>
-            主要製作遊戲相關的內容，包含攻略、體驗分享、美食，以及一些 AI 工具的應用。
-            分享自己在操作上的一些問題點與解決方法，讓自己和別人都能透過我的經驗吸收上一些新知。請大家多指教！
-          </p>
+          <p class="intro-lead">一個愛玩遊戲、也愛想遊戲的人。</p>
+          <p>比起單純報新聞，我更想聊聊新聞背後的「為什麼」：</p>
+          <ul class="why-list">
+            <li>為什麼大廠紛紛出走獨佔？</li>
+            <li>為什麼玩家開始不玩服務型遊戲？</li>
+            <li>為什麼高分作品不一定讓人買單？</li>
+          </ul>
+          <p>從磁碟機時代一路玩到現在，看過遊戲從一張磁片變成數位授權，也看過許多經典被重製、被改寫。這些經歷讓我在看待新作和產業變化時，多了一點不同的角度。</p>
+          <p>除了觀點文章，我也會在<a href={`${base}games/`} class="intro-link">「最近在玩」</a>記錄每款遊戲的真實心得，好不好玩，直接告訴你。</p>
+          <!-- 中文段落保持單行，避免原始碼換行在句子之間產生多餘空格 -->
+          <p class="intro-outro">這個網站是我和 AI 一起從零打造出來的。工具會變，但想把內容做好的心不會變。保持好奇、不斷嘗試，是我做這一切的初衷。請大家多指教！</p>
         </section>
 
         <section class="content-section">
@@ -35,21 +37,24 @@ const base = import.meta.env.BASE_URL;
             <div class="service-card">
               <div class="service-icon">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <!-- 晶片圖示：代表 AI 工具 -->
-                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
-                  <rect x="9" y="9" width="6" height="6"></rect>
-                  <line x1="9" y1="1" x2="9" y2="4"></line>
-                  <line x1="15" y1="1" x2="15" y2="4"></line>
-                  <line x1="9" y1="20" x2="9" y2="23"></line>
-                  <line x1="15" y1="20" x2="15" y2="23"></line>
-                  <line x1="20" y1="9" x2="23" y2="9"></line>
-                  <line x1="20" y1="14" x2="23" y2="14"></line>
-                  <line x1="1" y1="9" x2="4" y2="9"></line>
-                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                  <!-- 放大鏡圖示：代表遊戲觀察 -->
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                 </svg>
               </div>
-              <h3>AI 工具探索</h3>
-              <p>嘗試各種 AI 工具，把它們變成日常可用的幫手，像是 Gemini、ChatGPT、Claude、Antigravity 等，慢慢整理出適合自己的使用方式。</p>
+              <h3>遊戲觀察</h3>
+              <p>從產業新聞、財報到年度大獎，拆解遊戲圈背後的「為什麼」，用老玩家的角度聊聊這些變化對玩家的影響。</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <!-- 播放圖示：代表 YouTube 影片 -->
+                  <rect x="2" y="5" width="20" height="14" rx="3"></rect>
+                  <polygon points="10 9 15 12 10 15 10 9"></polygon>
+                </svg>
+              </div>
+              <h3>YouTube 影片</h3>
+              <p>遊戲為主，包含攻略、開箱、有趣的分享，以及 AI 相關分享，也慢慢嘗試不同類型的題材。</p>
             </div>
             <div class="service-card">
               <div class="service-icon">
@@ -65,23 +70,21 @@ const base = import.meta.env.BASE_URL;
             <div class="service-card">
               <div class="service-icon">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <!-- 播放圖示：代表 YouTube 影片 -->
-                  <rect x="2" y="5" width="20" height="14" rx="3"></rect>
-                  <polygon points="10 9 15 12 10 15 10 9"></polygon>
+                  <!-- 晶片圖示：代表 AI 工具與自動化 -->
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
                 </svg>
               </div>
-              <h3>YouTube 影片</h3>
-              <p>遊戲為主，包含攻略、開箱、有趣的分享，以及美食與 AI 相關分享，也慢慢嘗試不同類型的題材。</p>
-            </div>
-            <div class="service-card">
-              <div class="service-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <!-- 閃電圖示：代表自動化 -->
-                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                </svg>
-              </div>
-              <h3>AI 自動化</h3>
-              <p>透過 AI 代理人與 API 的搭配，製作一些小工具簡化行政作業。目前多應用在影片剪輯與日常生活中，簡化工作流程。</p>
+              <h3>AI 工具與自動化</h3>
+              <p>把 Gemini、Claude、Antigravity 等 AI 工具和 API 串在一起，做成簡化影片剪輯、寫作與日常行政的小幫手。工具變化很快，重點是找出適合自己的用法。</p>
             </div>
           </div>
         </section>
@@ -199,6 +202,65 @@ const base = import.meta.env.BASE_URL;
     gap: 0.6rem;
   }
 
+  /* ===== 自我介紹區塊：拉開層次，讓文字更好掃讀 ===== */
+
+  /* 行距加寬，並避免行尾只剩一個字 */
+  .content-section.intro-section p {
+    line-height: 1.85;
+    text-wrap: pretty;
+  }
+
+  /* 開頭一句話：字稍大、顏色較亮，當作視覺重點 */
+  .intro-section .intro-lead {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--color-text);
+    margin-bottom: 0.75rem;
+  }
+
+  /* 三個「為什麼」拆成清單，左側橘色線條引導視線 */
+  .why-list {
+    list-style: none;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .why-list li {
+    padding: 0.6rem 1rem;
+    color: var(--color-text);
+    line-height: 1.6;
+    background: rgba(234, 88, 12, 0.08);
+    border-left: 3px solid #EA580C;
+    border-radius: 0 0.5rem 0.5rem 0;
+  }
+
+  /* 內文連結：橘色加底線 */
+  .intro-link {
+    /* 連結字數很短，不讓它在手機版被拆成兩行 */
+    white-space: nowrap;
+    color: #FB923C;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+    text-decoration-color: rgba(251, 146, 60, 0.45);
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+  }
+
+  .intro-link:hover,
+  .intro-link:focus-visible {
+    color: #FDBA74;
+    text-decoration-color: currentColor;
+  }
+
+  /* 結尾收束段：上方細分隔線，與前面內容做出區隔 */
+  .intro-section .intro-outro {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
   .content-section h2::before {
     content: '';
     width: 7px;
@@ -220,7 +282,8 @@ const base = import.meta.env.BASE_URL;
 
   .what-i-do-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    /* 固定兩欄，四張卡片排成 2×2；手機版在下方 media query 改為單欄 */
+    grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
     margin-top: 1.5rem;
   }
