@@ -18,7 +18,7 @@ heroImage: "/images/tifa-popularity-hero.webp"
 <div style="text-align:center;">
   <img
     src="/images/tifa-popularity-hero.webp"
-    alt="Final Fantasy VII 蒂法身穿招牌白色背心、黑色皮裙與紅黑格鬥拳套站在米德加魔晄綠夜景前擺出武術架勢"
+    alt="Final Fantasy VII 蒂法在第七天堂酒吧托腮微笑，搭配花瓣光影與招牌白色背心吊帶造型"
     style="
       width: 100%;
       max-width: 800px;
@@ -47,7 +47,7 @@ heroImage: "/images/tifa-popularity-hero.webp"
 <div style="text-align:center;">
   <img
     src="/images/tifa-seventh-heaven-contrast.webp"
-    alt="蒂法在暖色調木質酒吧吧台旁調整紅黑格鬥拳套，展現溫柔酒吧老闆娘與硬派武術家的反差魅力"
+    alt="黃昏暖光與飄落花瓣中，蒂法在第七天堂木質酒吧內調整格鬥拳套準備迎戰，展現溫柔與硬派武術家的反差魅力"
     style="
       width: 100%;
       max-width: 800px;
@@ -99,7 +99,7 @@ heroImage: "/images/tifa-popularity-hero.webp"
 <div style="text-align:center;">
   <img
     src="/images/tifa-crossover-multiverse.webp"
-    alt="魔晄綠能量漩渦連結街頭格鬥霓虹擂台與星際列車軌道的跨次元電玩合作概念視覺"
+    alt="蒂法握緊蓄力拳頭站在魔晄綠能量漩渦中央，左側連結雨夜街頭格鬥霓虹、右側延伸宇宙星穹光軌的跨界合作視覺"
     style="
       width: 100%;
       max-width: 800px;
