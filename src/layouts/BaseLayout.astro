@@ -48,10 +48,10 @@ const resolvedOgImage = ogImage.startsWith('http')
     <link rel="icon" type="image/png" sizes="32x32" href={`${base}favicon-32x32.png`} />
     <slot name="head" />
   
-    <!-- Google Fonts: Space Grotesk + DM Sans -->
+    <!-- Google Fonts: Space Grotesk + DM Sans（使用 Variable Font 範圍精簡載入） -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..800&family=Space+Grotesk:wght@500..700&display=swap" rel="stylesheet" />
     <title>{title}</title>
     <ClientRouter />
     <!-- ✅ GA4 START -->

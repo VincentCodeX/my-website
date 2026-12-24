@@ -3,9 +3,31 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Navigation from '../components/Navigation.astro';
 
 const base = import.meta.env.BASE_URL;
+const siteOrigin = Astro.site ? Astro.site.origin : 'https://vincent2077.com';
+
+// 關於我頁面 ProfilePage 與 Person 結構化資料（串聯官方網站與 YouTube 頻道身分）
+const profileSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: `${siteOrigin}/about/`,
+  name: '文森｜關於我',
+  inLanguage: 'zh-TW',
+  mainEntity: {
+    '@type': 'Person',
+    '@id': `${siteOrigin}/#person`,
+    name: 'Vincent (文森遊戲)',
+    alternateName: ['黃昇瑞', 'Vincent', '文森遊戲'],
+    description: '從磁碟機時代玩到現在的老玩家，經營遊戲 YouTube 頻道，分享遊戲產業觀察、AI 工具實測與真實的遊玩心得。',
+    url: `${siteOrigin}/about/`,
+    sameAs: ['https://www.youtube.com/@VincentGame'],
+    knowsAbout: ['電玩遊戲評論', '遊戲產業觀察', '遊戲攻略', 'AI 工具應用', '自動化工作流'],
+  },
+};
+const safeProfileJsonLd = JSON.stringify(profileSchema).replace(/</g, '\\u003c');
 ---
 
 <BaseLayout title="文森｜關於我" description="我是 Vincent，一個從磁碟機時代玩到現在的老玩家，經營遊戲 YouTube 頻道，分享遊戲產業觀察與真實的遊玩心得。">
+  <script slot="head" is:inline type="application/ld+json" set:html={safeProfileJsonLd} />
   <Navigation />
 
   <main class="about-page">

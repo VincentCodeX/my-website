@@ -11,9 +11,40 @@ const allBlogPosts = await getCollection('blog');
 const recentPosts = allBlogPosts
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 3);
+
+const siteOrigin = Astro.site ? Astro.site.origin : 'https://vincent2077.com';
+
+// 首頁 WebSite 與創作者 Person 結構化資料（強化搜尋引擎與 AI 對創作者品牌的識別）
+const homeSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Person',
+      '@id': `${siteOrigin}/#person`,
+      name: 'Vincent (文森遊戲)',
+      alternateName: ['黃昇瑞', 'Vincent', '文森遊戲'],
+      url: `${siteOrigin}/about/`,
+      sameAs: ['https://www.youtube.com/@VincentGame'],
+      knowsAbout: ['電玩遊戲評論', '遊戲產業觀察', '遊戲攻略', 'AI 工具應用', '自動化工作流'],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${siteOrigin}/#website`,
+      url: `${siteOrigin}/`,
+      name: '文森｜遊戲攻略 × AI應用 × 資訊分享',
+      alternateName: '文森遊戲',
+      description: '黃昇瑞 Vincent 的個人網站，分享遊戲產業觀察、攻略心得、AI 工具實測與創作心得',
+      inLanguage: 'zh-TW',
+      author: { '@id': `${siteOrigin}/#person` },
+      publisher: { '@id': `${siteOrigin}/#person` },
+    },
+  ],
+};
+const safeHomeJsonLd = JSON.stringify(homeSchema).replace(/</g, '\\u003c');
 ---
 
 <BaseLayout title="文森｜遊戲攻略 × AI應用 × 資訊分享" description="黃昇瑞 Vincent 的個人網站，分享遊戲攻略、AI 工具實測與創作心得" ogImage="/og-image.jpg">
+  <script slot="head" is:inline type="application/ld+json" set:html={safeHomeJsonLd} />
   <Navigation />
   <Hero />
 
