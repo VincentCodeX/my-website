@@ -3,7 +3,7 @@ title: "怕一開口，就連最後的回憶都會碎掉——蒂法藏在微笑
 description: "大家都把蒂法看成溫柔可靠的鄰家大姊姊，但回頭細看《Final Fantasy VII》的劇情與表情，她其實是最害怕失去、也一直默默強撐的那個人。這篇帶你走進蒂法・洛克哈特不敢說出口的內心世界。"
 pubDate: "2026-12-29"
 tags: ["Final Fantasy VII", "蒂法", "Tifa", "角色解析", "遊戲評論", "FF7 Rebirth"]
-heroImage: "/images/tifa-inner-world-hero.webp"
+heroImage: "/images/tifa-fireworks-longing.webp"
 ---
 
 ## 我們以為她是隊伍裡最穩的人，其實她一直在強撐
@@ -12,8 +12,8 @@ heroImage: "/images/tifa-inner-world-hero.webp"
 
 <div style="text-align:center;">
   <img
-    src="/images/tifa-inner-world-hero.webp"
-    alt="雨夜第七天堂酒吧窗邊，蒂法輕撫雨窗與倒影中憂傷的自己對視，展現微笑背後的克制與孤單"
+    src="/images/tifa-fireworks-longing.webp"
+    alt="夜空煙火與燈火倒影前，蒂法仰望遠方、紅眼微顫帶著困惑與失落的特寫神情"
     style="
       width: 100%;
       max-width: 800px;
@@ -37,8 +37,8 @@ heroImage: "/images/tifa-inner-world-hero.webp"
 
 <div style="text-align:center;">
   <img
-    src="/images/tifa-fireworks-longing.webp"
-    alt="夜空煙火與燈火倒影前，蒂法仰望遠方、紅眼微顫帶著困惑與失落的特寫神情"
+    src="/images/tifa-inner-world-hero.webp"
+    alt="雨夜第七天堂酒吧窗邊，蒂法輕撫雨窗與倒影中憂傷的自己對視，展現微笑背後的克制與孤單"
     style="
       width: 100%;
       max-width: 800px;
