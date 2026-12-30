@@ -2,7 +2,7 @@
 // Three.js による3D背景アニメーション
 ---
 
-<canvas id="three-canvas"></canvas>
+<canvas id="three-canvas" transition:persist="three-bg"></canvas>
 
 <script>
   import * as THREE from 'three';
@@ -30,13 +30,37 @@
     if (!camera || !renderer) return;
     camera.aspect = window.innerWidth / window.innerHeight;
     camera.updateProjectionMatrix();
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(window.innerWidth, window.innerHeight);
+  };
+
+  // 分頁切換顯示狀態時暫停／恢復 WebGL 動畫迴圈以節省效能
+  const handleVisibilityChange = () => {
+    if (document.hidden) {
+      if (animationId !== null) {
+        cancelAnimationFrame(animationId);
+        animationId = null;
+      }
+    } else if (renderer && animationId === null) {
+      animate();
+    }
   };
 
   // Three.jsアニメーションの初期化
   function initThreeAnimation() {
+    // 尊重系統減少動態偏好設定
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
     const canvas = document.getElementById('three-canvas') as HTMLCanvasElement;
     if (!canvas) return;
+
+    // 跨頁導覽時若持久化 canvas 與 renderer 已存在，直接重用避免重建閃爍
+    if (renderer && renderer.domElement === canvas && document.contains(canvas)) {
+      if (!document.hidden && animationId === null) {
+        animate();
+      }
+      return;
+    }
 
     // 既存のアニメーションをクリーンアップ
     cleanupThreeAnimation();
@@ -47,7 +71,7 @@
     renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
 
     renderer.setSize(window.innerWidth, window.innerHeight);
-    renderer.setPixelRatio(window.devicePixelRatio);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     camera.position.z = 5;
 
     // パーティクルシステムの作成
@@ -122,15 +146,22 @@
 
     // イベントリスナーの追加
     document.addEventListener('mousemove', handleMouseMove);
+    document.addEventListener('visibilitychange', handleVisibilityChange);
     window.addEventListener('resize', handleResize);
 
     // アニメーションループの開始
     time = 0;
-    animate();
+    if (!document.hidden) {
+      animate();
+    }
   }
 
   // 動畫主迴圈（放慢粒子與圓環轉速，並以阻尼平滑跟隨滑鼠）
   function animate() {
+    if (document.hidden) {
+      animationId = null;
+      return;
+    }
     if (!scene || !camera || !renderer || !particlesMesh || !torus || !torus2) return;
 
     animationId = requestAnimationFrame(animate);
@@ -169,6 +200,7 @@
 
     // イベントリスナーの削除
     document.removeEventListener('mousemove', handleMouseMove);
+    document.removeEventListener('visibilitychange', handleVisibilityChange);
     window.removeEventListener('resize', handleResize);
 
     // Three.jsオブジェクトのクリーンアップ
@@ -199,14 +231,9 @@
     camera = null;
   }
 
-  // Astro View Transitionsに対応した初期化
+  // Astro View Transitionsに対応した初期化（搭配 transition:persist 保留同一 WebGL 畫布）
   document.addEventListener('astro:page-load', () => {
     initThreeAnimation();
-  });
-
-  // ページ離脱時のクリーンアップ
-  document.addEventListener('astro:before-preparation', () => {
-    cleanupThreeAnimation();
   });
 </script>
 

@@ -16,6 +16,9 @@ heroImage: "/images/ac-black-flag-layoff-hero.webp"
   <img
     src="/images/ac-black-flag-layoff-summary.webp"
     alt="遊戲桌面顯示 Steam 平台上刺客教條黑旗同步重製版高人數在線的活躍圖表"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -39,6 +42,10 @@ heroImage: "/images/ac-black-flag-layoff-hero.webp"
   <img
     src="/images/ac-black-flag-layoff-background.webp"
     alt="刺客教條黑旗同步重製版中兩艘海盜戰船在暴風雨海洋上交火的海戰場景"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -60,6 +67,10 @@ heroImage: "/images/ac-black-flag-layoff-hero.webp"
   <img
     src="/images/ac-black-flag-layoff-analysis.webp"
     alt="刺客教條黑旗同步重製版中從西班牙殖民地教堂塔頂鳥瞰整座熱帶島嶼的同步點視野"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

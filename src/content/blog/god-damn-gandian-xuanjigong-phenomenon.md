@@ -11,8 +11,9 @@ heroImage: "/images/gandian-01.webp"
 <div style="text-align:center;">
   <img
     src="/images/gandian-01.webp"
-    width="800"
-    height="422"
+    width="512"
+    height="288"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -31,8 +32,10 @@ heroImage: "/images/gandian-01.webp"
 <div style="text-align:center;">
   <img
     src="/images/gandian-02.webp"
-    width="800"
-    height="422"
+    width="512"
+    height="288"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -53,8 +56,10 @@ heroImage: "/images/gandian-01.webp"
 <div style="text-align:center;">
   <img
     src="/images/gandian-03.webp"
-    width="800"
-    height="422"
+    width="512"
+    height="288"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

@@ -21,6 +21,9 @@ heroImage: "/images/ps-disc-end-01.webp"
   <img
     src="/images/ps-disc-end-01.webp"
     alt="PlayStation 5 遊戲光碟盒與藍光光碟片堆疊在桌面上，代表實體光碟即將走入歷史"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -42,6 +45,10 @@ heroImage: "/images/ps-disc-end-01.webp"
   <img
     src="/images/ps-disc-end-02.webp"
     alt="城市街道上拉下鐵捲門並貼著結束營業公告的實體遊戲零售店，象徵通路萎縮"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -65,6 +72,10 @@ heroImage: "/images/ps-disc-end-01.webp"
   <img
     src="/images/ps-disc-end-03.webp"
     alt="白底背景上擺放的任天堂 Switch 遊戲卡匣與紅色包裝盒，說明鑰匙卡卡匣設計"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -96,6 +107,10 @@ heroImage: "/images/ps-disc-end-01.webp"
   <img
     src="/images/ps-disc-end-04.webp"
     alt="熱鬧的任天堂官方周邊商品授權店內陳列的玩具公仔與逛街顧客，說明官方直營店生態"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -118,6 +133,10 @@ heroImage: "/images/ps-disc-end-01.webp"
   <img
     src="/images/ps-disc-end-05.webp"
     alt="玩家在客廳手持手機顯示遊戲下載兌換代碼並連結至電視介面，代表數位遊戲購買"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -145,6 +164,10 @@ heroImage: "/images/ps-disc-end-01.webp"
   <img
     src="/images/ps-disc-end-06.webp"
     alt="筆記型電腦螢幕上顯示的藍色財務分析長條圖與營收趨勢圖表，用以背書實體與數位成本"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

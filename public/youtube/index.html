@@ -2304,7 +2304,7 @@
                             </div>
                         </div>
                     </div>
-                    <iframe src="" title="${video.title.replace(/"/g, '&quot;')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <iframe title="${video.title.replace(/"/g, '&quot;')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 </div>
                 <div class="video-meta">
                     <div class="video-title"></div>
@@ -2321,7 +2321,7 @@
                 if (card.classList.contains('playing')) return;
                 document.querySelectorAll('.video-card.playing').forEach(c => {
                     c.classList.remove('playing');
-                    c.querySelector('iframe').src = '';
+                    c.querySelector('iframe').src = 'about:blank';
                 });
                 card.classList.add('playing');
                 card.querySelector('iframe').src =

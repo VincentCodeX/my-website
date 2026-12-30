@@ -16,6 +16,9 @@ heroImage: "/images/sony-license-not-ownership-hero.webp"
   <img
     src="/images/sony-license-not-ownership-summary.webp"
     alt="玩家面對 Sony 數位遊戲條款提醒信與數位所有權受限的爭議情境"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -37,6 +40,10 @@ Sony 這週開始向控制台用戶寄出信件，內容並非新政策，而是
   <img
     src="/images/sony-license-not-ownership-background.webp"
     alt="PlayStation 實體光碟停產爭議與加州數位授權法律訴訟天平示意圖"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -78,6 +85,10 @@ Sony 這週開始向控制台用戶寄出信件，內容並非新政策，而是
   <img
     src="/images/sony-license-not-ownership-analysis.webp"
     alt="遊戲實況主面臨平台帳號授權收回與數位版權風險之困境"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -99,6 +110,10 @@ Switch 2 上線的「虛擬遊戲卡」功能,讓已購買下載版軟體的帳�
   <img
     src="/images/sony-license-not-ownership-comparison.webp"
     alt="Sony 數位授權限制與任天堂 Switch 2 虛擬遊戲卡出借機制之產品決策對比"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

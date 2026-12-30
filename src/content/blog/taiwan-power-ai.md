@@ -20,6 +20,9 @@ heroImage: "/images/jensen-huang-nvidia-taiwan-hq-power-speech.webp"
 <div style="text-align:center;">
   <img
     src="/images/jensen-huang-nvidia-taiwan-hq-power-speech.webp"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 700px;
@@ -55,6 +58,10 @@ heroImage: "/images/jensen-huang-nvidia-taiwan-hq-power-speech.webp"
 <div style="text-align:center;">
   <img
     src="/images/taiwan-power-grid-challenge.webp"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 700px;

@@ -16,6 +16,9 @@ heroImage: "/images/nintendo-earnings-hero.webp"
   <img
     src="/images/nintendo-earnings-summary.webp"
     alt="任天堂2026年Q1財報數據摘要與Switch 2銷量獲利趨勢圖表"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -43,6 +46,10 @@ heroImage: "/images/nintendo-earnings-hero.webp"
   <img
     src="/images/nintendo-earnings-background.webp"
     alt="任天堂 Switch 2 掌機與財報營業利益暴增利潤圖表展示"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -77,6 +84,10 @@ heroImage: "/images/nintendo-earnings-hero.webp"
   <img
     src="/images/nintendo-earnings-analysis.webp"
     alt="Switch 2與PS5主機售價調漲幅度對比與市場銷售分析"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -98,6 +109,10 @@ heroImage: "/images/nintendo-earnings-hero.webp"
   <img
     src="/images/nintendo-earnings-story.webp"
     alt="雙修玩家的舒適遊戲房間與 Switch 2 遊戲生活實境"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

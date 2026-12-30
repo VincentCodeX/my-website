@@ -21,6 +21,9 @@ heroImage: "/images/tga-2026-goty-prediction.webp"
   <img
     src="/images/tga-2026-goty-prediction.webp"
     alt="TGA 2026 年度遊戲預測：金色獎盃左側為 GTA 6 邁阿密霓虹跑車、右側為惡靈古堡安魂曲血紅恐怖廢墟與保護傘標誌的對決視覺"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -46,6 +49,10 @@ heroImage: "/images/tga-2026-goty-prediction.webp"
   <img
     src="/images/tga-2026-goty-six-contenders.webp"
     alt="TGA 2026 年度遊戲 GOTY 六強象徵展台：GTA 6 霓虹棕櫚樹、惡靈古堡安魂曲古董鑰匙、時之笛三角力量與陶笛、Control Resonant、影之刃零與 007 First Light"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -58,7 +65,7 @@ heroImage: "/images/tga-2026-goty-prediction.webp"
 ### 🚗 Grand Theft Auto VI（Rockstar Games）
 
 * **優勢**：Metacritic 媒體分 **99 分**，追平《時之笛》保持多年的史上最高紀錄。開放世界的規模與細節，幾乎沒有對手。
-* **劣勢**：用戶評分一度只有 5.6 分，媒體與玩家之間的落差是史上最大（詳細可以看我之前寫的[這篇分析](/blog/GTA6-媒體與玩家評分落差)）。
+* **劣勢**：用戶評分一度只有 5.6 分，媒體與玩家之間的落差是史上最大（詳細可以看我之前寫的[這篇分析](/blog/gta6-媒體與玩家評分落差/)）。
 
 ### 🧟 惡靈古堡：安魂曲（Capcom）
 
@@ -105,6 +112,10 @@ heroImage: "/images/tga-2026-goty-prediction.webp"
   <img
     src="/images/tga-2026-reason-vs-heart.webp"
     alt="理智與感性的天秤：左側數據圖表與金幣代表 GTA 6 評分優勢，右側紅色水晶心與洋館鑰匙代表惡靈古堡安魂曲的情感投入，天秤偏向感性"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -138,6 +149,10 @@ GTA 6 的技術和開放世界真的沒話說，但我不太喜歡它的劇情�
   <img
     src="/images/tga-2026-ocarina-remake-classic.webp"
     alt="薩爾達傳說時之笛重製版：神殿石台上的藍色時之陶笛與三角力量，從 1998 年低多邊形畫面過渡到現代高畫質，象徵忠於原作的全面翻新"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -208,7 +223,7 @@ GTA 6 在技術上幾乎無可挑剔，拿 GOTY 我完全能接受。但遊戲�
 >
 > 🔗 **相關文章：**
 > - [TGA 2026 入圍名單全整理：GTA 6 還沒發售就拿 8 項提名](/blog/2026-11-18-tga-2026-nominees)
-> - [GTA 6 媒體 99 分、玩家只給 5.6：史上最大評分落差](/blog/GTA6-媒體與玩家評分落差)
+> - [GTA 6 媒體 99 分、玩家只給 5.6：史上最大評分落差](/blog/gta6-媒體與玩家評分落差/)
 > - [2027 年 4 月 8 日：《FINAL FANTASY VII 啟示》公布發售日](/blog/ff7-revelation-2027-4-8)
 > - [《薩爾達傳說 時之笛》重製版 96 分、4 天賣 520 萬：全收集 40 小時後的心得](/blog/zelda-ocarina-of-time-remake)
 >

@@ -17,6 +17,9 @@ tags: ["AI工具", "本地AI", "Gemma"]
 <div style="text-align:center;">
   <img
     src="/images/gemma4-local-ai.webp"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 700px;

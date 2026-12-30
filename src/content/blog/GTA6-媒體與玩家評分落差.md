@@ -16,6 +16,9 @@ heroImage: "/images/gta6-score-gap-hero.webp"
   <img
     src="/images/gta6-score-gap-summary.webp"
     alt="雙螢幕顯示綠色高分與紅色低分強烈對比的電競桌面，象徵 GTA 6 在 Metacritic 媒體 99 分與玩家 5.6 分的史上最大評分落差"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -75,6 +78,10 @@ heroImage: "/images/gta6-score-gap-hero.webp"
   <img
     src="/images/gta6-score-gap-background.webp"
     alt="現代客廳大螢幕播放熱帶海濱公路敞篷跑車夕陽畫面與桌上泛紅光的手機，呈現 GTA 6 首發熱銷 4500 萬套卻遭遇網路負評洗版的反差"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -108,6 +115,10 @@ Metacritic 最大的硬傷，在於**不會驗證評分者是否真的買過遊�
   <img
     src="/images/gta6-score-gap-analysis.webp"
     alt="霓虹現代手把墨鏡跑車與復古手把盾牌羅盤隔著發光機械鍵盤對峙，象徵 GTA 6 與薩爾達傳說時之笛粉絲的 Metacritic 評分互洗大戰"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -145,6 +156,10 @@ Metacritic 最大的硬傷，在於**不會驗證評分者是否真的買過遊�
   <img
     src="/images/gta6-score-gap-comparison.webp"
     alt="深夜客廳沙發上揉眼睛感到疲憊的玩家與電視中汽車加油的日常畫面，呼應 GTA 6 鎖定 30fps 傷眼與過度擬真像做家事的玩家抱怨"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

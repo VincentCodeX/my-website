@@ -24,6 +24,9 @@ heroImage: "/images/ai-characters-world-models-1.webp"
 <div style="text-align:center;">
   <img
     src="/images/ai-characters-world-models-1.webp"
+    width="1024"
+    height="576"
+    decoding="async"
     style="
       width: 100%;
       max-width: 700px;
@@ -48,6 +51,10 @@ heroImage: "/images/ai-characters-world-models-1.webp"
 <div style="text-align:center;">
   <img
     src="/images/ai-characters-world-models-2.webp"
+    width="1024"
+    height="576"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 700px;

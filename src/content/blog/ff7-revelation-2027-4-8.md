@@ -16,6 +16,9 @@ heroImage: "/images/ff7-revelation-hero.webp"
   <img
     src="/images/ff7-revelation-2027-summary.webp"
     alt="FINAL FANTASY VII 啟示 2027 年 4 月 8 日全平台同步發售發表會大螢幕展示與現場盛況"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -39,6 +42,10 @@ State of Play 上，官方正式定名《Final Fantasy VII 啟示》，並公開
   <img
     src="/images/ff7-revelation-2027-background.webp"
     alt="PlayStation State of Play 發表會現場展示《FF7 啟示》實機戰鬥畫面與探索預覽"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -58,6 +65,10 @@ State of Play 上，官方正式定名《Final Fantasy VII 啟示》，並公開
   <img
     src="/images/ff7-revelation-2027-analysis.webp"
     alt="《FINAL FANTASY VII 啟示》DLC 賽菲羅斯太刀與文森特戰術風衣裝備陳列，展示全新戰鬥換裝系統"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

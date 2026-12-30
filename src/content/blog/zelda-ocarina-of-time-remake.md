@@ -16,6 +16,9 @@ heroImage: "/images/zelda-ocarina-remake-hero.webp"
   <img
     src="/images/zelda-ocarina-remake-summary.webp"
     alt="《薩爾達傳說 時之笛》Switch 2 重製版拿下 Metacritic 96 高分與熱銷佳績背後的隱憂概念圖"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -39,6 +42,10 @@ heroImage: "/images/zelda-ocarina-remake-hero.webp"
   <img
     src="/images/zelda-ocarina-remake-background.webp"
     alt="1998 年 N64 復古卡匣對比 2026 年 Switch 2《薩爾達傳說 時之笛》重製版首發 520 萬套熱銷盛況"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -66,6 +73,10 @@ heroImage: "/images/zelda-ocarina-remake-hero.webp"
   <img
     src="/images/zelda-ocarina-remake-analysis.webp"
     alt="《薩爾達傳說 時之笛》重製版 40 小時全收集評測：Boss 難度過低與單一存檔點設計缺點分析"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

@@ -12,6 +12,9 @@ heroImage: "/images/rtx-spark-ai-pc-hero.webp"
 <div style="text-align:center;">
   <img
     src="/images/rtx-spark-ai-pc-hero.webp"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;

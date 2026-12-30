@@ -11,6 +11,9 @@ heroImage: "/images/ocarina-of-time-01.webp"
 <div style="text-align:center;">
   <img
     src="/images/ocarina-of-time-01.webp"
+    width="825"
+    height="464"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;
@@ -49,6 +52,10 @@ heroImage: "/images/ocarina-of-time-01.webp"
 <div style="text-align:center;">
   <img
     src="/images/ocarina-of-time-02.webp"
+    width="1093"
+    height="615"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;
@@ -69,6 +76,10 @@ heroImage: "/images/ocarina-of-time-01.webp"
 <div style="text-align:center;">
   <img
     src="/images/ocarina-of-time-03.webp"
+    width="1088"
+    height="612"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;
@@ -93,6 +104,10 @@ heroImage: "/images/ocarina-of-time-01.webp"
 <div style="text-align:center;">
   <img
     src="/images/ocarina-of-time-04.webp"
+    width="1089"
+    height="613"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;

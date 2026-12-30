@@ -16,6 +16,9 @@ heroImage: "/images/service-game-hero.webp"
   <img
     src="/images/service-game-01.webp"
     alt="現代電競房間內玩家對著顯示伺服器關閉停服訊息的電視畫面抱頭無奈，代表星鳴特攻等服務型遊戲大作的失敗與關服"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -43,6 +46,10 @@ heroImage: "/images/service-game-hero.webp"
   <img
     src="/images/service-game-02.webp"
     alt="擺放在質感木桌上的 PS5 主機、控制器與流光沙漏，象徵玩家有限時間與主機成本的雙重壓力"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -66,6 +73,10 @@ heroImage: "/images/service-game-hero.webp"
   <img
     src="/images/service-game-03.webp"
     alt="陽光灑落的溫馨客廳中玩家使用掌機輕鬆享受獨立卡牌遊戲，象徵尊重玩家時間的小丑牌 Balatro 等作品"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

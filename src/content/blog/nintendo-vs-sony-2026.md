@@ -12,6 +12,9 @@ heroImage: "/images/nintendo-vs-sony-01.webp"
   <img
     src="/images/nintendo-vs-sony-01.webp"
     alt="任天堂 Switch 與 Sony PlayStation 5 主機及控制器在科技桌面上的對決"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -35,6 +38,10 @@ heroImage: "/images/nintendo-vs-sony-01.webp"
   <img
     src="/images/nintendo-vs-sony-02.webp"
     alt="在現代化會議室中並排的任天堂、PlayStation 及 Xbox 遊戲手把，象徵全平台開發趨勢"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -58,6 +65,10 @@ heroImage: "/images/nintendo-vs-sony-01.webp"
   <img
     src="/images/nintendo-vs-sony-03.webp"
     alt="現代化遊戲開發工作室中顯示 3D 角色模型設計的雙螢幕工作站"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -85,6 +96,10 @@ heroImage: "/images/nintendo-vs-sony-01.webp"
   <img
     src="/images/nintendo-vs-sony-04.webp"
     alt="被拆解的遊戲手把內部電路板與類比搖桿組件，呈現硬體飄移與技術解析"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

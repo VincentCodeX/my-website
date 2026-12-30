@@ -14,6 +14,9 @@ heroImage: "/images/tifa-fireworks-longing.webp"
   <img
     src="/images/tifa-fireworks-longing.webp"
     alt="夜空煙火與燈火倒影前，蒂法仰望遠方、紅眼微顫帶著困惑與失落的特寫神情"
+    width="800"
+    height="422"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -39,6 +42,10 @@ heroImage: "/images/tifa-fireworks-longing.webp"
   <img
     src="/images/tifa-inner-world-hero.webp"
     alt="雨夜第七天堂酒吧窗邊，蒂法輕撫雨窗與倒影中憂傷的自己對視，展現微笑背後的克制與孤單"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;
@@ -90,6 +97,10 @@ heroImage: "/images/tifa-fireworks-longing.webp"
   <img
     src="/images/tifa-girls-sanctuary.webp"
     alt="在第七天堂暖黃燈光與霓虹招牌下，蒂法與愛麗絲、尤菲頭靠著頭露出溫柔放鬆笑容的珍貴日常"
+    width="800"
+    height="422"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 800px;

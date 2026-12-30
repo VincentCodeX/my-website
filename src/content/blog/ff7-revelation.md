@@ -19,6 +19,9 @@ heroImage: "/images/tifa.webp"
 <div style="text-align:center;">
   <img
     src="/images/tifa.webp"
+    width="960"
+    height="540"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;
@@ -57,6 +60,10 @@ heroImage: "/images/tifa.webp"
 <div style="text-align:center;">
   <img
     src="/images/cloud.webp"
+    width="960"
+    height="540"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;
@@ -79,6 +86,10 @@ heroImage: "/images/tifa.webp"
 <div style="text-align:center;">
   <img
     src="/images/ss01.webp"
+    width="960"
+    height="540"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;
@@ -101,6 +112,10 @@ heroImage: "/images/tifa.webp"
 <div style="text-align:center;">
   <img
     src="/images/sid.webp"
+    width="960"
+    height="540"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;
@@ -119,6 +134,10 @@ heroImage: "/images/tifa.webp"
 <div style="text-align:center;">
   <img
     src="/images/ss03.webp"
+    width="960"
+    height="540"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;
@@ -141,6 +160,10 @@ heroImage: "/images/tifa.webp"
 <div style="text-align:center;">
   <img
     src="/images/ss05.webp"
+    width="960"
+    height="540"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;
@@ -161,6 +184,10 @@ heroImage: "/images/tifa.webp"
 <div style="text-align:center;">
   <img
     src="/images/ss07.webp"
+    width="960"
+    height="540"
+    loading="lazy"
+    decoding="async"
     style="
       width: 100%;
       max-width: 450px;
